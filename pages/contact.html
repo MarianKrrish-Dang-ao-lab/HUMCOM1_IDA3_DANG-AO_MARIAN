@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MK Flower Shop - CONTACT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" rel="stylesheet">
+<style>
+
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+
+ margin:0;
+
+ color:#101d3b;
+
+ font-family:Gotham,"Montserrat",Arial,sans-serif;
+
+ background:#eafaff
+
+}
+
+.navbar{
+
+ position:sticky;top:0;z-index:5;
+
+ display:flex;align-items:center;
+
+ justify-content:space-between;
+
+ gap:18px;padding:14px 4%;
+
+ background:#bceeff
+
+}
+
+.logo{
+
+ text-align:center;color:#101d3b;
+
+ text-decoration:none;line-height:1
+
+}
+
+.logo span{
+
+ display:block;font:52px "Alex Brush",cursive
+
+}
+
+.logo small{font-size:13px;font-weight:bold}
+
+nav{
+
+ display:flex;align-items:center;
+
+ gap:clamp(10px,2vw,30px);flex-wrap:wrap
+
+}
+
+nav a{
+
+ font-size:13px;color:#101d3b;text-decoration:none
+
+}
+
+nav a:hover{font-weight:bold}
+
+.nav-icons{display:flex;align-items:center;gap:8px;white-space:nowrap}
+
+.nav-icons button{
+
+ border:0;border-radius:10px;padding:4px 7px;
+
+ background:transparent;color:#101d3b;
+
+ font-size:25px;line-height:1;cursor:pointer
+
+}
+
+.nav-icons button:hover{background:#ffffff80}
+
+.utility-panel{
+
+ position:absolute;top:calc(100% + 8px);right:4%;z-index:10;
+
+ width:calc(100vw - 32px);max-width:360px;padding:18px;
+
+ color:#101d3b;background:#f8fdff;border:1px solid #bdeeff;
+
+ border-radius:18px;box-shadow:0 8px 24px #6ba9d477
+
+}
+
+.utility-panel h2{margin:0 0 10px;font-size:20px}
+
+.utility-panel form label{display:block;margin-bottom:8px;font-weight:bold}
+
+.utility-input-row{display:flex;gap:8px}
+
+.utility-input-row input{
+
+ flex:1;min-width:0;padding:10px;border:1px solid #c5dff0;
+
+ border-radius:14px;font:inherit
+
+}
+
+.utility-input-row button,.utility-close{
+
+ border:0;border-radius:14px;padding:10px 14px;
+
+ background:#397db9;color:white;font-weight:bold;cursor:pointer
+
+}
+
+.utility-message{font-size:13px;margin:10px 0 0}
+
+.cart-count{
+
+ display:inline-grid;place-items:center;min-width:18px;height:18px;
+
+ padding:0 4px;border-radius:12px;background:#397db9;color:white;
+
+ font-size:11px;vertical-align:middle
+
+}
+
+.cart-items{max-height:220px;overflow-y:auto}
+
+.cart-item{
+
+ display:flex;align-items:center;justify-content:space-between;gap:10px;
+
+ padding:8px 0;border-bottom:1px solid #c6e7f8;font-size:13px
+
+}
+
+.cart-remove{
+
+ border:0;background:transparent;color:#9e2d4d;font-weight:bold;cursor:pointer
+
+}
+
+.cart-total{font-weight:bold;text-align:right}
+
+.cart-clear{
+
+ border:1px solid #183c78;border-radius:14px;padding:9px 12px;
+
+ background:transparent;color:#183c78;font-weight:bold;cursor:pointer;
+
+ margin:0 8px 8px 0
+
+}
+
+.search-result-highlight{background:#bceeff;outline:3px solid #397db9;border-radius:4px}
+
+[hidden]{display:none!important}
+
+
+
+.page{
+
+ position:relative;max-width:1240px;
+
+ min-height:620px;margin:22px auto;
+
+ padding:55px 5%;overflow:hidden;
+
+ background:#f8fdff;
+
+ box-shadow:0 8px 28px #8bc9e866
+
+}
+
+.wave:before,.wave:after{
+
+ content:"";position:absolute;z-index:0;
+
+ left:-5%;width:110%;height:155px;
+
+ background:#bdeeff;opacity:.72;border-radius:50%
+
+}
+
+.wave:before{top:-105px}
+
+.wave:after{bottom:-112px}
+
+.page>*{position:relative;z-index:1}
+
+
+
+.home{
+
+ display:grid;grid-template-columns:1fr 1fr;
+
+ align-items:center;gap:35px;min-height:570px
+
+}
+
+.welcome{text-align:center}
+
+.welcome h1{
+
+ font-size:clamp(32px,4vw,58px);
+
+ font-weight:400;margin:0
+
+}
+
+.script{
+
+ font-family:"Alex Brush",cursive;
+
+ font-size:clamp(75px,10vw,135px);
+
+ line-height:.9;color:#050d20
+
+}
+
+.tagline{
+
+ font-family:Georgia,serif;
+
+ font-weight:bold;font-style:italic;line-height:1.35
+
+}
+
+.shop-btn{
+
+ display:inline-flex;align-items:center;gap:15px;
+
+ padding:12px 24px;border-radius:30px;
+
+ background:#397db9;color:white;
+
+ text-decoration:none;font-weight:bold;
+
+ box-shadow:0 5px 14px #6aa9df80
+
+}
+
+.shop-btn b{font-size:25px}
+
+.hero-photo{
+
+ width:100%;height:420px;object-fit:cover;
+
+ border-radius:24px;
+
+ box-shadow:0 8px 24px #6ba9d477
+
+}
+
+
+
+.section-title{
+
+ text-align:center;font-size:38px;margin:0 0 25px
+
+}
+
+.section-title.left{text-align:left}
+
+.about-content{
+
+ display:grid;grid-template-columns:2fr 1fr;
+
+ gap:35px;align-items:center
+
+}
+
+.about-content img{
+
+ width:100%;height:390px;
+
+ object-fit:cover;border-radius:35px
+
+}
+
+.about-content p{
+
+ font-size:14px;line-height:1.6;text-align:center
+
+}
+
+
+
+.flower-grid{
+
+ display:grid;grid-template-columns:repeat(4,1fr);
+
+ gap:28px;max-width:1000px;margin:auto
+
+}
+
+.flower-grid article,.occasion-grid article{text-align:center}
+
+.flower-grid img{
+
+ width:100%;height:155px;object-fit:cover;
+
+ border-radius:15px;
+
+ box-shadow:0 5px 15px #80b9dc55
+
+}
+
+.flower-grid b{display:block;margin-top:8px}
+
+
+
+.occasion-grid{
+
+ display:grid;grid-template-columns:repeat(6,1fr);
+
+ gap:22px;align-items:center
+
+}
+
+.occasion-grid article{grid-column:span 2}
+
+.occasion-grid article:nth-child(4){grid-column:2/span 2}
+
+.occasion-grid article:nth-child(5){grid-column:4/span 2}
+
+.occasion-grid img{
+
+ width:100%;height:205px;
+
+ object-fit:cover;border-radius:12px
+
+}
+
+.occasion-grid h3{font-size:16px}
+
+
+
+.custom{text-align:center}
+
+.custom-title{font-size:76px;margin:0}
+
+.subtitle{
+
+ text-align:center;margin:8px 0 30px;
+
+ font-family:Georgia,serif;font-size:18px
+
+}
+
+.custom-layout{
+
+ display:grid;grid-template-columns:1.2fr 1fr;
+
+ gap:35px;text-align:left
+
+}
+
+.choose-panel,.bouquet-panel,.options label{
+
+ background:#f7fcff;border:1px solid #c6e7f8;
+
+ border-radius:24px;padding:18px;
+
+ box-shadow:0 4px 14px #80b9dc55
+
+}
+
+.choose-panel h3,.bouquet-panel h3{
+
+ text-align:center;margin:0 0 15px
+
+}
+
+.choose-grid{
+
+ display:grid;grid-template-columns:repeat(4,1fr);
+
+ gap:10px
+
+}
+
+.choose-grid button{
+
+ border:1px solid #d1e9f7;border-radius:14px;
+
+ background:white;padding:12px 5px;
+
+ font-size:34px;cursor:pointer
+
+}
+
+.choose-grid span{
+
+ display:block;font:13px Georgia,serif
+
+}
+
+.bouquet-panel{text-align:center}
+
+.bouquet-preview{
+
+ height:180px;display:grid;place-items:center;
+
+ font-size:110px;background:#edf8ff;
+
+ border-radius:18px
+
+}
+
+#selected{text-align:center;font-size:13px}
+
+.options{
+
+ display:flex;align-items:center;
+
+ justify-content:center;gap:14px;
+
+ flex-wrap:wrap;margin-top:22px
+
+}
+
+.options label{
+
+ font-weight:bold;display:flex;
+
+ flex-direction:column;gap:10px
+
+}
+
+select{
+
+ padding:10px;border:1px solid #c5dff0;
+
+ border-radius:18px
+
+}
+
+.swatches{display:flex;gap:9px}
+
+.swatches i{
+
+ width:28px;height:28px;border-radius:50%;
+
+ background:#f4a6c8
+
+}
+
+.swatches i:nth-child(2){background:#c8a8e8}
+
+.swatches i:nth-child(3){background:#a9e2f5}
+
+.swatches i:nth-child(4){background:#f7dfb9}
+
+.swatches i:nth-child(5){background:#9ab58d}
+
+.ribbons{font-size:22px}
+
+.create,.reset{
+
+ border:0;border-radius:30px;
+
+ padding:15px 22px;cursor:pointer;font-weight:bold
+
+}
+
+.create{background:#183c78;color:white}
+
+.reset{
+
+ background:transparent;border:2px solid #183c78;
+
+ color:#183c78
+
+}
+
+
+
+.services-grid{
+
+ display:grid;grid-template-columns:repeat(3,1fr);
+
+ gap:30px;text-align:center
+
+}
+
+.services-grid article img{
+
+ width:100%;height:190px;
+
+ object-fit:cover;border-radius:12px
+
+}
+
+.services-grid h3{font-size:15px}
+
+.services-grid p{font-size:13px;line-height:1.5}
+
+
+
+
+.contact{
+
+ min-height:570px;padding-top:55px;text-align:center
+
+}
+
+.contact-title{
+
+ text-align:left;font-size:48px;margin:0 0 12px
+
+}
+
+.contact-subtitle{
+
+ text-align:left;font-size:23px;
+
+ font-style:italic;font-weight:900;
+
+ margin:0 0 10px;color:#090d17
+
+}
+
+.contact-intro{
+
+ font-size:18px;font-weight:800;
+
+ margin:0 auto 38px
+
+}
+
+.contact-details{
+
+ margin:0 auto 55px;
+
+ font-size:29px;line-height:1.55;
+
+ font-weight:900;letter-spacing:.3px
+
+}
+
+.contact-details p{margin:0}
+
+.contact-closing{
+
+ font-family:Georgia,serif;
+
+ font-size:25px;font-weight:900;
+
+ font-style:italic;line-height:1.4;
+
+ margin:0 auto;max-width:900px
+
+}
+
+
+
+.thanks{
+
+ min-height:570px;display:flex;
+
+ flex-direction:column;align-items:center;
+
+ justify-content:center;text-align:center
+
+}
+
+.thanks h2{
+
+ font-family:Georgia,serif;
+
+ font-size:64px;font-weight:1000;
+
+ font-style:italic;letter-spacing:1px;
+
+ margin:0 0 8px;color:#050505
+
+}
+
+.thanks p{font-size:15px;margin:0;color:#303030}
+
+
+
+footer{
+
+ text-align:center;padding:25px;
+
+ background:#bceeff;font-size:12px;font-weight:bold
+
+}
+
+
+
+/* BLUE WAVE AT TOP AND BOTTOM */
+
+.page.wave:before{
+
+ top:0;left:-5%;height:105px;width:110%;
+
+ border-radius:0 0 48% 48%;opacity:.65
+
+}
+
+.page.wave:after{
+
+ bottom:0;left:-5%;width:110%;height:105px;
+
+ border-radius:48% 48% 0 0;opacity:.65
+
+}
+
+
+
+
+body{font-size:17px;line-height:1.45}
+
+.navbar{gap:20px;padding:16px 4%}
+
+nav{gap:clamp(12px,2.1vw,32px)}
+
+nav a{font-size:14px}
+
+.page{margin:26px auto;padding:60px 5%}
+
+.section-title{font-size:40px;margin-bottom:30px}
+
+.about-content{gap:42px}
+
+.about-content p{font-size:15px}
+
+.flower-grid{gap:32px}
+
+.flower-info{font-size:14px}
+
+.occasion-grid{gap:26px}
+
+.occasion-card-title{font-size:17px}
+
+.occasion-info p{font-size:15px}
+
+.custom-layout{gap:42px}
+
+.subtitle{font-size:20px}
+
+.custom-title{font-size:80px}
+
+.services-grid{gap:36px}
+
+.services-grid h3{font-size:16px}
+
+.services-grid p{font-size:14px}
+
+.contact-title{font-size:52px}
+
+.contact-subtitle{font-size:24px}
+
+.contact-intro{font-size:19px}
+
+.thanks p{font-size:16px}
+
+footer{padding:28px;font-size:13px}
+
+@media(max-width:800px){
+
+ .navbar{align-items:flex-start;flex-wrap:wrap}
+
+ nav{order:3;width:100%;justify-content:center}
+
+ .home,.about-content,.custom-layout{grid-template-columns:1fr}
+
+ .hero-photo{height:280px}
+
+ .flower-grid{grid-template-columns:repeat(2,1fr)}
+
+ .occasion-grid{grid-template-columns:repeat(2,1fr)}
+
+ .occasion-grid article,
+
+ .occasion-grid article:nth-child(4),
+
+ .occasion-grid article:nth-child(5){grid-column:auto}
+
+ .services-grid{grid-template-columns:1fr 1fr}
+
+ .page{margin:10px}
+
+ .custom-title{font-size:55px}
+
+}
+
+@media(max-width:700px){
+
+ .contact-title{font-size:38px}
+
+ .contact-intro{font-size:14px;line-height:1.5}
+
+ .contact-details{font-size:20px;margin-bottom:38px}
+
+ .contact-closing{font-size:19px}
+
+ .thanks h2{font-size:48px}
+
+}
+
+@media(max-width:480px){
+
+ .services-grid{grid-template-columns:1fr}
+
+ .choose-grid{grid-template-columns:repeat(2,1fr)}
+
+ nav a{font-size:11px}
+
+ .page{padding:38px 5%}
+
+}
+
+
+nav a.active { font-weight: bold; text-decoration: underline; }
+</style>
+</head>
+<body>
+<header class="navbar">
+ <a class="logo" href="Dang-aoProject.html"><span>MK</span><small>FLOWER SHOP</small></a>
+ <nav>
+ <a href="Dang-aoProject.html">HOME</a>
+ <a href="about.html">ABOUT</a>
+ <a href="flowers.html">OUR FLOWER</a>
+ <a href="occasion.html">SPECIAL OCCASION</a>
+ <a href="custom.html">CUSTOM BOUQUETS</a>
+ <a href="services.html">SERVICES</a>
+ <a href="contact.html" class="active">CONTACT</a>
+ </nav>
+ <div class="nav-icons">
+  <button type="button" id="search-toggle" aria-label="Search" aria-expanded="false">⌕</button>
+  <button type="button" id="cart-toggle" aria-label="Shopping cart" aria-expanded="false">🛒 <span class="cart-count" id="cart-count">0</span></button>
+ </div>
+ <div class="utility-panel" id="search-panel" hidden>
+  <form id="search-form">
+   <label for="site-search">Search this page</label>
+   <div class="utility-input-row">
+    <input id="site-search" type="search" placeholder="Search flowers or services">
+    <button type="submit">Search</button>
+   </div>
+  </form>
+  <p class="utility-message" id="search-message" role="status"></p>
+ </div>
+ <div class="utility-panel" id="cart-panel" hidden>
+  <h2>Your Cart</h2>
+  <div class="cart-items" id="cart-items"><p>Your cart is empty.</p></div>
+  <p class="cart-total" id="cart-total">Total: PHP 0.00</p>
+  <button class="cart-clear" id="clear-cart" type="button">Clear Cart</button>
+  <button class="utility-close" id="cart-close" type="button">Close</button>
+ </div>
+</header>
+<main>
+<section class="page wave contact" id="contact">
+
+
+
+ <h2 class="contact-title">CONTACT US NOW:</h2>
+
+
+
+ <h3 class="contact-subtitle">GET IN TOUCH WITH US</h3>
+
+
+
+ <p class="contact-intro">
+
+ HAVE QUESTIONS OR WANT TO ORDER A BOUQUET?
+
+ WE WOULD LOVE TO HEAR FROM YOU!
+
+ </p>
+
+
+
+ <div class="contact-details">
+
+ <p>FACEBOOK: MKFLOWERHOP</p>
+
+ <p>INSTAGRAM: @MKFLOWERSHOP</p>
+
+ <p>EMAIL: MKFLOWERSHP@GMAIL.COM</p>
+
+ </div>
+
+
+
+ <p class="contact-closing">
+
+ "THANK YOU FOR CHOOSING MKFLOWERSHOP. LET YOUR
+
+ <br> LOVE BLOOM!"
+
+ </p>
+
+
+
+</section>
+</main>
+<footer>MK FLOWER SHOP · WHERE EVERY FLOWER TELLS A STORY</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
